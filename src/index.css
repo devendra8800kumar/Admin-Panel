@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-primary: #0A4FAF;
+}
+
+::-webkit-scrollbar{
+  @apply hidden
+}
